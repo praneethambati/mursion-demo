@@ -21,7 +21,7 @@ const T = {
   textMut: "#3A3A3A",
 };
 
-// ── Scenarios ──────────────────────────────────────────────────────────────────
+// ── Scenarios testfjhjffififiu mf──────────────────────────────────────────────────────────────────
 const SCENARIOS = {
   classroom: {
     id: "classroom",
